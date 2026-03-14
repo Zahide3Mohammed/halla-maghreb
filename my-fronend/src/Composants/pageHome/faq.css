@@ -1,0 +1,110 @@
+/* faq.css */
+
+.AuthX_FaqSection_Wrapper_33 {
+  padding: 80px 20px;
+  background: #ffffff;
+}
+
+.AuthX_FaqMain_Container_33 {
+  max-width: 1200px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 60px;
+  align-items: start;
+}
+
+/* Left side */
+.AuthX_FaqIntro_Box_33 h2 {
+  font-size: 3rem;
+  font-weight: 700;
+  line-height: 1.1;
+  color: #0f172a;
+}
+
+.AuthX_Color_Pink_01 {
+  color: #ec4899 ;
+}
+
+.AuthX_Color_Blue_02 {
+  color: #2563eb;
+}
+
+.AuthX_Color_Orange_03 {
+  color: #ff8a00;
+}
+
+.AuthX_FaqIntro_Box_33 p {
+  margin-top: 20px;
+  color: #475569;
+  font-size: 1.1rem;
+}
+
+/* FAQ items */
+.AuthX_FaqList_Accord_33 {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.AuthX_FaqItem_Row_33 {
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  padding: 18px 22px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  background: #fff;
+}
+
+.AuthX_FaqItem_Row_33:hover {
+  border-color: rgb(168, 0, 0);
+}
+
+.AuthX_FaqQuest_Header_33 {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.AuthX_FaqQuest_Header_33 h4 {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: #0f172a;
+}
+
+.AuthX_FaqQuest_Header_33 span {
+  font-size: 1.4rem;
+  color: black;
+}
+
+/* Answer */
+.AuthX_FaqAnsw_Body_33 {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.35s ease;
+}
+
+.AuthX_FaqItem_Row_33.AuthX_State_Active .AuthX_FaqAnsw_Body_33 {
+  max-height: 200px;
+  margin-top: 12px;
+}
+
+.AuthX_FaqAnsw_Body_33 p {
+  color: rgb(168, 0, 0);
+  line-height: 1.6;
+  font-weight: 500;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .AuthX_FaqMain_Container_33 {
+    grid-template-columns: 1fr;
+  }
+
+  .AuthX_FaqIntro_Box_33 h2 {
+    font-size: 2.4rem;
+  }
+}
+
+.AuthX_LTR_Align { text-align: left; direction: ltr; }
+.AuthX_RTL_Align { text-align: right; direction: rtl; }

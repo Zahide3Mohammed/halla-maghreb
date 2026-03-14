@@ -1,0 +1,191 @@
+/* --- Variables & Themes --- */
+:root {
+  --ax-bg-55: #f5f7ff;
+  --ax-card-bg-55: #ffffff;
+  --ax-text-main-55: #333333;
+  --ax-text-meta-55: #6c757d;
+  --ax-border-55: #e6e9f0;
+  --ax-primary-55: #7c73e6;
+  --ax-primary-hover-55: #6a61cc;
+  --ax-nav-active-bg-55: #7c73e6;
+  --ax-nav-active-text-55: #ffffff;
+  --ax-shadow-55: 0 4px 12px rgba(0,0,0,0.05);
+}
+.dark, [data-theme='dark'] {
+  --ax-bg-55: #0a0a0a;           /* كحل مطفي - خالص */
+  --ax-card-bg-55: #171717;      /* رمادي غامق جدا للكارطات */
+  --ax-text-main-55: #ededed;    /* أبيض مكسور شوية باش ما يجهرش العين */
+  --ax-text-meta-55: #a3a3a3;    /* رمادي متوسط للوقت والوصف */
+  --ax-border-55: #262626;       /* حدود خفيفة بزاف */
+  --ax-input-bg-55: #0a0a0a;     /* خلفية الـ Inputs */
+  --ax-shadow-55: 0 4px 20px rgba(0, 0, 0, 0.5); /* ضل قوي حيت الخلفية كحلة */
+}
+
+/* --- Global Layout --- */
+.AuthX_ClubApp_Wrapper_55 {
+  background-color: var(--ax-bg-55);
+  min-height: 100vh;
+  height: max-content;
+  width: 100%;
+  font-family: -apple-system, system-ui, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  color: var(--ax-text-main-55);
+  padding: 10px 0;
+}
+
+.AuthX_MainGrid_Layout_55 {
+  display: grid;
+  grid-template-columns: 220px 1fr 280px;
+  gap: 10px;
+  max-width: 100%;
+  margin: 0 auto;
+  padding: 0 10px;
+}
+
+/* --- FIX AVATARS --- */
+.AuthX_Avatar_Wrap_55 {
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  overflow: hidden;
+  position: relative;
+  background: var(--ax-border-55);
+  border: 1px solid var(--ax-border-55);
+}
+
+.AuthX_Avatar_Wrap_55.AuthX_SizeMd_55 { width: 42px; height: 42px; }
+.AuthX_Avatar_Wrap_55.AuthX_SizeSm_55 { width: 32px; height: 32px; }
+
+.AuthX_AvatarImg_Main_55 {
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: cover;
+  display: block;
+  margin: auto;
+}
+
+.AuthX_Avatar_Wrap_55 svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+/* --- Sidebar Navigation --- */
+.AuthX_SideNav_Menu_55 { display: flex; flex-direction: column; gap: 8px; position: sticky; top: 20px; }
+.AuthX_NavItem_Link_55 {
+  display: flex; align-items: center; gap: 12px; padding: 12px 18px;
+  border-radius: 12px; cursor: pointer; transition: all 0.2s ease;
+  color: var(--ax-text-main-55); font-weight: 500; text-decoration: none;
+}
+.AuthX_NavItem_Link_55:hover { background-color: var(--ax-border-55); }
+.AuthX_NavItem_Link_55.active { background-color: var(--ax-nav-active-bg-55); color: var(--ax-nav-active-text-55); box-shadow: var(--ax-shadow-55); }
+
+/* --- Create Post Card --- */
+.AuthX_CreatePost_Card_55 {
+  background-color: var(--ax-card-bg-55);
+  border-radius: 16px;
+  padding: 20px;
+  border: 1px solid var(--ax-border-55);
+  box-shadow: var(--ax-shadow-55);
+  margin-bottom: 10px;
+}
+
+.AuthX_CreatePost_Header_55 { display: flex; width: 100%; gap: 15px; align-items: center; margin-bottom: 15px; }
+.AuthX_PostInput_Control_55 {
+  flex: 1; background-color: var(--ax-bg-55); border: 1px solid var(--ax-border-55);
+  color: var(--ax-text-main-55); padding: 12px 20px; border-radius: 25px; font-size: 15px;
+}
+.AuthX_PostInput_Control_55:focus { outline: none; border-color: var(--ax-primary-55); }
+
+.AuthX_PostPreview_Media_55 {
+  position: relative; margin: 15px 0; border-radius: 12px; overflow: hidden; max-height: 300px;
+  border: 1px solid var(--ax-border-55);
+}
+.AuthX_PostPreview_Media_55 img { width: 100%; height: 100%; object-fit: contain; }
+.AuthX_RemoveMedia_Btn_55 {
+  position: absolute; top: 10px; right: 10px; background: rgba(0,0,0,0.6);
+  color: white; border: none; border-radius: 40%; width: 20px; height: 20px; cursor: pointer;
+}
+
+.AuthX_CreatePost_Footer_55 { display: flex; justify-content: space-between; align-items: center; border-top: 1px solid var(--ax-border-55); padding-top: 15px; }
+.AuthX_Option_Btn_55 { background: none; border: 1px solid var(--ax-border-55); padding: 8px 16px; border-radius: 8px; color: var(--ax-text-meta-55); cursor: pointer; display: flex; align-items: center; gap: 8px; font-size: 14px; font-weight: 500; }
+.AuthX_PostSubmit_Btn_55 { background-color: var(--ax-primary-55); color: white; border: none; padding: 10px 25px; border-radius: 10px; cursor: pointer; font-weight: 600; transition: background 0.2s; }
+.AuthX_PostSubmit_Btn_55:hover { background-color: var(--ax-primary-hover-55); }
+.AuthX_PostSubmit_Btn_55:disabled { opacity: 0.5; cursor: not-allowed; }
+
+/* --- Post Item Card --- */
+.AuthX_PostItem_Card_55 {
+  background-color: var(--ax-card-bg-55);
+  border-radius: 16px;
+  padding: 15px;
+  border: 1px solid var(--ax-border-55);
+  box-shadow: var(--ax-shadow-55);
+  margin-bottom: 10px;
+}
+
+.AuthX_PostItem_Head_55 { display: flex; gap: 15px; align-items: start; }
+.AuthX_PostItem_Info_55 { flex: 1; }
+.AuthX_Meta_Row_55 { display: flex; justify-content: space-between; align-items: center; }
+.AuthX_AuthorName_Txt_55 { font-weight: 700; font-size: 16px; color: var(--ax-text-main-55); }
+.AuthX_Dots_Menu_55 { color: var(--ax-text-meta-55); cursor: pointer; font-weight: bold; }
+.AuthX_MetaSub_55 { color: var(--ax-text-meta-55); font-size: 13px; margin-top: 2px; }
+
+.AuthX_PostItem_Content_55 { margin-top: 15px; }
+.AuthX_PostItem_Content_55 p { line-height: 1.6; font-size: 15px; color: var(--ax-text-main-55); margin-bottom: 15px; white-space: pre-wrap; }
+.AuthX_PostItem_Media_55 { border-radius: 12px; overflow: hidden; border: 1px solid var(--ax-border-55); background: #000; }
+.AuthX_PostItem_Media_55 img { width: 100%; max-height: 550px; object-fit: contain; display: block; }
+
+/* --- Actions & Buttons --- */
+.AuthX_PostActions_Wrapper_55 { margin-top: 15px; }
+.AuthX_PostActions_Flex_55 { display: flex; gap: 15px; padding-top: 10px; border-top: 1px solid var(--ax-border-55); }
+.AuthX_Action_Btn_55 { background: none; border: none; display: flex; align-items: center; gap: 8px; color: var(--ax-text-meta-55); cursor: pointer; font-size: 14px; padding: 8px 12px; border-radius: 8px; transition: background 0.2s; }
+.AuthX_Action_Btn_55:hover { background: var(--ax-bg-55); }
+.AuthX_Action_Btn_55.liked { color: #f43f5e; font-weight: 600; }
+.AuthX_HeartIcon_Wrap_55 svg { transition: transform 0.2s ease; }
+.AuthX_Action_Btn_55.liked .AuthX_HeartIcon_Wrap_55 svg { transform: scale(1.1); }
+
+/* --- Comments Section --- */
+.AuthX_CommentsSection_Box_55 { margin-top: 20px; padding: 15px; background: var(--ax-bg-55); border-radius: 12px; }
+.AuthX_CommentInput_Wrap_55 { display: flex; gap: 10px; margin-bottom: 20px; }
+.AuthX_CommentInput_Wrap_55 input { flex: 1; border: 1px solid var(--ax-border-55); border-radius: 20px; padding: 10px 18px; outline: none; font-size: 14px; }
+.AuthX_CommentItem_Row_55 { display: flex; gap: 12px; margin-bottom: 15px; align-items: flex-start; }
+.AuthX_CommentBubble_Txt_55 { background: var(--ax-card-bg-55); padding: 12px 16px; border-radius: 18px; flex: 1; border: 1px solid var(--ax-border-55); box-shadow: 0 2px 4px rgba(0,0,0,0.02); }
+.AuthX_CommentBubble_Txt_55 b { font-size: 13px; display: block; margin-bottom: 4px; color: var(--ax-text-main-55); }
+.AuthX_CommentBubble_Txt_55 p { margin: 0; font-size: 14px; line-height: 1.4; color: var(--ax-text-main-55); }
+
+/* --- Right Sidebar Widgets --- */
+.AuthX_WidgetCard_Box_55 { background: var(--ax-card-bg-55); border-radius: 16px; padding: 20px; border: 1px solid var(--ax-border-55); box-shadow: var(--ax-shadow-55); position: sticky; top: 20px; }
+.AuthX_WidgetCard_Box_55 h4 { margin-top: 0; margin-bottom: 20px; font-size: 17px; font-weight: 700; }
+.AuthX_ClubItem_Row_55 { display: flex; gap: 12px; align-items: center; margin-bottom: 18px; }
+.AuthX_ItemInfo_Col_55 { flex: 1; display: flex; flex-direction: column; }
+.AuthX_ItemName_Txt_55 { font-weight: 600; font-size: 14px; color: var(--ax-text-main-55); }
+.AuthX_ItemSub_Txt_55 { font-size: 12px; color: var(--ax-text-meta-55); }
+.AuthX_JoinInline_Btn_55 { background: var(--ax-primary-55); color: #fff; border: none; padding: 6px 14px; border-radius: 8px; font-size: 12px; font-weight: 600; cursor: pointer; }
+
+/* --- Load More Button --- */
+.AuthX_ShowMore_Btn_55 {
+  width: 100%; padding: 15px; margin: 20px 0; background: var(--ax-card-bg-55); border: 1px dashed var(--ax-primary-55);
+  color: var(--ax-primary-55); border-radius: 12px; cursor: pointer; font-weight: 600; transition: all 0.2s;
+}
+.AuthX_ShowMore_Btn_55:hover { background: var(--ax-primary-55); color: white; }
+
+/* --- Responsive --- */
+@media (max-width: 1100px) {
+  .AuthX_MainGrid_Layout_55 { grid-template-columns: 80px 1fr 280px; }
+  .AuthX_NavItem_Link_55 span { display: none; }
+}
+
+@media (max-width: 900px) {
+  .AuthX_MainGrid_Layout_55 { grid-template-columns: 1fr; }
+  .AuthX_LeftNav_Aside_55, .AuthX_RightWidgets_Aside_55 { display: none; }
+}
+.user-avatar-link {
+    display: inline-block;
+    transition: transform 0.2s ease;
+}
+
+.user-avatar-link:hover {
+    transform: scale(1.1); /* تكبر التصويرة شوية ملي يتحط عليها الماوس */
+    cursor: pointer;
+}

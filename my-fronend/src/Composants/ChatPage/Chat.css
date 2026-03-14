@@ -1,0 +1,168 @@
+.AuthX_AppContainer_55 {
+  --user-main-hover: color-mix(in srgb, var(--user-main-color), rgb(255, 255, 255) 90%);
+  --user-light-bg: color-mix(in srgb, var(--user-main-color), transparent 80%);
+  --user-border-alpha: color-mix(in srgb, var(--user-main-color), transparent 70%);
+  
+  display: flex;
+  height: 90dvh;
+  background-color: #f8fafc;
+  font-family: 'Inter', system-ui, sans-serif;
+  overflow: hidden;
+}
+
+/* --- TABS BUTTONS --- */
+.AuthX_TabButtons_55 {
+  display: flex;
+  padding: 0 10px 10px;
+  gap: 10px;
+  border-bottom: 1px solid #f1f5f9;
+}
+
+.AuthX_TabBtn_55 {
+  flex: 1;
+  padding: 8px;
+  border: none;
+  background: #f1f5f9;
+  border-radius: 10px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s;
+  font-size: 0.85rem;
+}
+
+.AuthX_TabBtn_55.active {
+  background: var(--user-main-color);
+  color: white;
+}
+
+/* --- HEADER PROFILE --- */
+.AuthX_HeaderProfile_55 {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.AuthX_HeaderAvatar_55 {
+  width: 40px;
+  height: 40px;
+  border-radius: 10px;
+  object-fit: cover;
+}
+
+/* --- باقي الستايل ديالك بدون تغيير --- */
+.AuthX_SidebarLeft_55 {
+  width: 280px;
+  background: #ffffff;
+  border-right: 1px solid #e2e8f0;
+  display: flex; flex-direction: column;
+  padding: 20px 0;
+ }
+.AuthX_SidebarTitle_55 { 
+  padding: 0 20px 20px; font-size: 1.25rem; font-weight: 700; color: #1e293b; 
+}
+.AuthX_GroupsList_55 { flex: 1; overflow-y: auto; padding: 10px; }
+.AuthX_GroupItem_55 { display: flex; align-items: center; padding: 12px; margin-bottom: 8px; border-radius: 16px; cursor: pointer; transition: all 0.2s ease; }
+.AuthX_GroupItem_55:hover { background-color: #f1f5f9; }
+.AuthX_Active_55 { background-color: var(--user-light-bg) !important; border-left: 4px solid var(--user-main-color) !important; }
+.AuthX_AvatarSm_55 { width: 48px; height: 48px; border-radius: 12px; object-fit: cover; margin-right: 12px; }
+.AuthX_Name_55 { font-weight: 600; font-size: 0.95rem; margin: 0; }
+.AuthX_Status_55 { font-size: 0.8rem; color: #22c55e; margin: 0; }
+.AuthX_ChatWindow_55 { flex: 1; display: flex; flex-direction: column; background: #fff; }
+.AuthX_ChatHeader_55 {
+  padding: 10px 25px;
+  border-bottom: 1px solid #f1f5f9;
+  background: #fff; 
+  backdrop-filter: blur(10px);
+}
+.AuthX_MessagesArea_55 { 
+  flex: 1;
+  overflow: hidden;
+  padding: 15px;
+  overflow-y: auto;
+  background-image:radial-gradient(#e2e8f0 1px, transparent 1px);
+  background-size: 20px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+.AuthX_MsgRow_55 {
+  display: flex;width: 10%;
+  align-items: flex-end;
+  gap: 0px;
+}
+.AuthX_Me_55 { 
+  align-self: flex-end;
+  flex-direction: row-reverse
+}
+.AuthX_NotMe_55 { align-self: flex-start; }
+.AuthX_MsgAvatar_55 {
+  width: 32px; 
+  height: 32px; 
+  border-radius: 50%;
+}
+.AuthX_MsgBubble_55 {
+  padding: 12px 16px;
+  border-radius: 18px;
+  width: max-content;max-width: 300px;
+  font-size: 0.95rem;
+  line-height: 1.4; }
+.AuthX_Me_55 .AuthX_MsgBubble_55 {
+  background: var(--user-main-color) !important;
+  background: linear-gradient(135deg, var(--user-main-color), var(--user-main-hover)) !important;
+  color: #fff;
+  border-bottom-right-radius: 4px;
+}
+.AuthX_NotMe_55 .AuthX_MsgBubble_55 {
+  background: #f1f5f9;
+  color: #1e293b;
+  border-bottom-left-radius: 4px;
+}
+.AuthX_ChatImg_55 { 
+  max-width: 250px; border-radius: 10px; margin-bottom: 5px; 
+}
+.AuthX_MsgTime_55 {
+  font-size: 0.7rem;
+  color: #64748b;
+  margin-top: 4px;
+  display: block; 
+}
+.AuthX_InputContainer_55 { 
+  padding:5px; background: #fff; border-top: 1px solid #f1f5f9; 
+}
+.AuthX_MsgText_55{
+  color: black;
+}
+.AuthX_InputPill_55 {
+  display: flex;
+  align-items: center;
+  background: #f1f5f9;
+  padding: 8px 15px; border-radius: 30px; gap: 5px; 
+  border: 1px solid transparent; }
+.AuthX_InputPill_55:focus-within { border-color: var(--user-main-color); background: #fff; }
+.AuthX_MainInput_55 { flex: 1; background: transparent; border: none; outline: none; padding: 10px; }
+.AuthX_IconBtn_55 { background: none; border: none; color: #64748b; cursor: pointer; }
+.AuthX_IconBtn_55:hover { color: var(--user-main-color); }
+.AuthX_BtnSend_55 { 
+  background: var(--user-main-color) !important; 
+  border: none; 
+  width: 40px !important;  
+  height: 40px !important;
+  border-radius: 50%; display: flex; 
+  align-items: center; 
+  justify-content: center; cursor: pointer;
+}
+.AuthX_BtnSend_55:hover { background: #64748b !important; }
+.AuthX_SidebarRight_55 { width: 280px; background: #fff; border-left: 1px solid #e2e8f0; padding: 20px; display: flex; flex-direction: column; gap: 25px; }
+.AuthX_GoalCard_55 { background: var(--user-light-bg) !important; padding: 15px; border-radius: 16px; border: 1px solid var(--user-border-alpha); }
+.AuthX_GoalLabel_55 { font-size: 0.7rem; font-weight: 800; color: rgb(97, 97, 97); }
+.AuthX_MemberItem_55 { display: flex; align-items: center; gap: 10px; margin-bottom: 12px; }
+.AuthX_MemberImg_55 {
+  width: 35px;
+  height: 35px; 
+  border-radius: 50%;
+  object-fit: cover;
+}
+.AuthX_OnlineDot_55 { width: 10px; height: 10px; background: #22c55e; border: 2px solid #fff; border-radius: 50%; position: absolute; bottom: 0; right: 0; }
+.AuthX_AvatarWrapper_55 { position: relative; }
+.AuthX_PreviewImg_55 { width: 80px; height: 80px; border-radius: 10px; object-fit: cover; }
+.AuthX_ClosePreview_55 { position: absolute; top: -5px; right: -5px; background: #ef4444; color: white; border: none; border-radius: 50%; width: 20px; height: 20px; cursor: pointer; }
